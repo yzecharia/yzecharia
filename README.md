@@ -46,7 +46,8 @@ Electrical Engineering graduate (B.Sc., Ariel University, computers and communic
 ## Tools & skills
 
 - **HDL:** Verilog, SystemVerilog (packages, structs, enums, `generate`, parameterised modules)
-- **Verification:** directed self-checking testbenches, immediate assertions, SVA properties, waveform review in xsim
+- **Verification:** directed self-checking testbenches, immediate assertions, SVA properties, waveform review in xsim and SPV TraceWave
 - **FPGA flow:** Vivado (xsim, lint, synthesis, implementation, XDC constraints, timing and utilization reports)
+- **Simulation:** Vivado xsim, SPV TraceSim
 - **Boards:** Digilent Nexys A7-100T, Basys3
 - **Also:** UART bring-up with tio and CoolTerm, block and state diagrams, Git
